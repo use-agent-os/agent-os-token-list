@@ -4,7 +4,7 @@
   "version": {
     "major": 0,
     "minor": 1,
-    "patch": 0
+    "patch": 1
   },
   "tags": {},
   "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
@@ -313,6 +313,14 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x6eda83fc299c10d474068a7e69771c809bcbbba3.png"
+    },
+    {
+      "name": "Texel",
+      "symbol": "TEXEL",
+      "address": "0x0DdCAb9ae04bDA0c87eCC1640636FA11e8e613E8",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x0DdCAb9ae04bDA0c87eCC1640636FA11e8e613E8.png"
     }
   ]
 }
