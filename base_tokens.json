@@ -3,7 +3,7 @@
   "timestamp": "2023-08-01T23:11:11Z",
   "version": {
     "major": 0,
-    "minor": 7,
+    "minor": 8,
     "patch": 0
   },
   "tags": {},
@@ -1012,6 +1012,14 @@
       "chainId": 8453,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0x236aa50979d5f3de3bd1eeb40e81137f22ab794b.png"
+    },
+    {
+      "name": "Gourdes",
+      "symbol": "GOURDES",
+      "address": "0xB614b287dA2BD9574181cF9CCA8D049d26AF22d0",
+      "chainId": 8453,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xB614b287dA2BD9574181cF9CCA8D049d26AF22d0.png"
     }
   ]
 }
