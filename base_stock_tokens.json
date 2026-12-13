@@ -1,9 +1,9 @@
 {
   "name": "Base Stock Tokens",
-  "timestamp": "2026-12-02T07:39:53Z",
+  "timestamp": "2026-12-13T18:56:21Z",
   "version": {
     "major": 1,
-    "minor": 2,
+    "minor": 3,
     "patch": 0
   },
   "tags": {
@@ -54,6 +54,17 @@
       ]
     },
     {
+      "name": "Archer Aviation Inc.",
+      "symbol": "ACHRc",
+      "address": "0xb2000000000000000000008a494d531d88cf55d6",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000008a494d531d88cf55d6.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Adobe Inc.",
       "symbol": "ADBEc",
       "address": "0xb20000000000000000000034533ed3961f222cd4",
@@ -98,6 +109,39 @@
       ]
     },
     {
+      "name": "C3.ai, Inc.",
+      "symbol": "AIc",
+      "address": "0xb20000000000000000000072b5c2b2d18ee8a2a5",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000072b5c2b2d18ee8a2a5.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Astera Labs, Inc.",
+      "symbol": "ALABc",
+      "address": "0xb200000000000000000000476c5a355abe1a2794",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000476c5a355abe1a2794.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Applied Materials, Inc.",
+      "symbol": "AMATc",
+      "address": "0xb2000000000000000000009c1a6794874ddab197",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000009c1a6794874ddab197.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "AMC Entertainment Holdings, Inc.",
       "symbol": "AMCc",
       "address": "0xb200000000000000000000cd7e6b8042cb7c2bb5",
@@ -115,6 +159,28 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000000d8ce462e99ee7a47b.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Amgen Inc.",
+      "symbol": "AMGNc",
+      "address": "0xb20000000000000000000049d38a179c97e33381",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000049d38a179c97e33381.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Amkor Technology, Inc.",
+      "symbol": "AMKRc",
+      "address": "0xb2000000000000000000002c8b0e3d7ff26f81a0",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000002c8b0e3d7ff26f81a0.png",
       "tags": [
         "stock"
       ]
@@ -142,12 +208,34 @@
       ]
     },
     {
+      "name": "Abercrombie & Fitch Co.",
+      "symbol": "ANFc",
+      "address": "0xb20000000000000000000019641b253b3e2c8a24",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000019641b253b3e2c8a24.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Anthropic, PBC",
       "symbol": "ANTc",
       "address": "0xb20000000000000000000016e38fd364d271ba28",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000016e38fd364d271ba28.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Applied Digital Corporation",
+      "symbol": "APLDc",
+      "address": "0xb2000000000000000000007cbdf8fa3861e51721",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000007cbdf8fa3861e51721.png",
       "tags": [
         "stock"
       ]
@@ -301,6 +389,7 @@
       "address": "0xb200000000000000000000535fe96f18204bfd96",
       "chainId": 8453,
       "decimals": 8,
+      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
       "tags": [
         "stock"
       ]
@@ -388,6 +477,18 @@
       "address": "0xb200000000000000000000720133eedf525f93e2",
       "chainId": 8453,
       "decimals": 8,
+      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Constellation Energy Corporation",
+      "symbol": "CEGc",
+      "address": "0xb200000000000000000000da9874b62b55e791b5",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000da9874b62b55e791b5.png",
       "tags": [
         "stock"
       ]
@@ -415,12 +516,34 @@
       ]
     },
     {
+      "name": "Ciena Corporation",
+      "symbol": "CIENc",
+      "address": "0xb2000000000000000000008258e8647cea5f4a19",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000008258e8647cea5f4a19.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Cipher Digital Inc.",
       "symbol": "CIFRc",
       "address": "0xb200000000000000000000690275843b6e246286",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000690275843b6e246286.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Cleveland-Cliffs Inc.",
+      "symbol": "CLFc",
+      "address": "0xb200000000000000000000bf75a42183508f2614",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000bf75a42183508f2614.png",
       "tags": [
         "stock"
       ]
@@ -465,6 +588,39 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000e4a60215e10d6d8c2b.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Coherent Corp.",
+      "symbol": "COHRc",
+      "address": "0xb200000000000000000000a8c925f62e6d194715",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000a8c925f62e6d194715.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Compass, Inc.",
+      "symbol": "COMPc",
+      "address": "0xb200000000000000000000a1d16a625a68f38811",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000a1d16a625a68f38811.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "ConocoPhillips",
+      "symbol": "COPc",
+      "address": "0xb200000000000000000000ec622942b76a2d3b21",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000ec622942b76a2d3b21.png",
       "tags": [
         "stock"
       ]
@@ -525,6 +681,17 @@
       ]
     },
     {
+      "name": "Carvana Co.",
+      "symbol": "CVNAc",
+      "address": "0xb200000000000000000000ffb10718f880a48274",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000ffb10718f880a48274.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "DoorDash, Inc.",
       "symbol": "DASHc",
       "address": "0xb200000000000000000000bf391678bf2e38cedb",
@@ -536,12 +703,45 @@
       ]
     },
     {
+      "name": "Datadog, Inc.",
+      "symbol": "DDOGc",
+      "address": "0xb2000000000000000000002c99976e240ed773e6",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000002c99976e240ed773e6.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Dell Technologies Inc.",
+      "symbol": "DELLc",
+      "address": "0xb20000000000000000000050fe6d1ef35b02e8fd",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000050fe6d1ef35b02e8fd.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Trump Media & Technology Group Corp.",
       "symbol": "DJTc",
       "address": "0xb200000000000000000000428e3a3eebbb20692b",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000428e3a3eebbb20692b.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Krispy Kreme, Inc.",
+      "symbol": "DNUTc",
+      "address": "0xb2000000000000000000005c41b0018612629072",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000005c41b0018612629072.png",
       "tags": [
         "stock"
       ]
@@ -580,12 +780,45 @@
       ]
     },
     {
+      "name": "Emerson Electric Co.",
+      "symbol": "EMRc",
+      "address": "0xb200000000000000000000fcd9c2a4ee4a2b5481",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000fcd9c2a4ee4a2b5481.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Enphase Energy, Inc.",
       "symbol": "ENPHc",
       "address": "0xb2000000000000000000007a90b2d9ed101035a8",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000007a90b2d9ed101035a8.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Ford Motor Company",
+      "symbol": "Fc",
+      "address": "0xb200000000000000000000ce4f8fc7ba5ca0359b",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000ce4f8fc7ba5ca0359b.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Figma, Inc.",
+      "symbol": "FIGc",
+      "address": "0xb2000000000000000000003fa80315bfd87efed8",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000003fa80315bfd87efed8.png",
       "tags": [
         "stock"
       ]
@@ -613,12 +846,45 @@
       ]
     },
     {
+      "name": "Fluence Energy, Inc.",
+      "symbol": "FLNCc",
+      "address": "0xb200000000000000000000695b10dd3e1b0ea070",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000695b10dd3e1b0ea070.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Firefly Aerospace Inc.",
+      "symbol": "FLYc",
+      "address": "0xb2000000000000000000004fc7a0c25178a0d633",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000004fc7a0c25178a0d633.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "First Solar, Inc.",
       "symbol": "FSLRc",
       "address": "0xb200000000000000000000b096f2f6021ac39617",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000b096f2f6021ac39617.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Six Flags Entertainment Corporation",
+      "symbol": "FUNc",
+      "address": "0xb2000000000000000000000199ae48796c61909e",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000000199ae48796c61909e.png",
       "tags": [
         "stock"
       ]
@@ -652,6 +918,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000acccfe56da68b19a0d.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Corning Incorporated",
+      "symbol": "GLWc",
+      "address": "0xb2000000000000000000008c06c1b3e7590ac982",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000008c06c1b3e7590ac982.png",
       "tags": [
         "stock"
       ]
@@ -712,12 +989,34 @@
       ]
     },
     {
+      "name": "Harley-Davidson, Inc.",
+      "symbol": "HOGc",
+      "address": "0xb2000000000000000000001faa7fa5ef4184ede5",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000001faa7fa5ef4184ede5.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Robinhood Markets, Inc.",
       "symbol": "HOODc",
       "address": "0xb2000000000000000000006f944897540579d3f2",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000006f944897540579d3f2.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Hewlett Packard Enterprise Company",
+      "symbol": "HPEc",
+      "address": "0xb200000000000000000000d8aeccf70906ab125d",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000d8aeccf70906ab125d.png",
       "tags": [
         "stock"
       ]
@@ -767,12 +1066,34 @@
       ]
     },
     {
+      "name": "Hycroft Mining Holding Corporation",
+      "symbol": "HYMCc",
+      "address": "0xb200000000000000000000fbc17101e786511a5e",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000fbc17101e786511a5e.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "ImmunityBio, Inc.",
       "symbol": "IBRXc",
       "address": "0xb20000000000000000000077d13d6c79b6c11c5a",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000077d13d6c79b6c11c5a.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Infleqtion, Inc.",
+      "symbol": "INFQc",
+      "address": "0xb200000000000000000000b387255897c96fa9b1",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
       "tags": [
         "stock"
       ]
@@ -833,12 +1154,34 @@
       ]
     },
     {
+      "name": "Gartner, Inc.",
+      "symbol": "ITc",
+      "address": "0xb20000000000000000000042cbbae483635c3774",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000042cbbae483635c3774.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Johnson & Johnson",
       "symbol": "JNJc",
       "address": "0xb20000000000000000000090658e3f9b29e2f5c2",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000090658e3f9b29e2f5c2.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "KLA Corporation",
+      "symbol": "KLACc",
+      "address": "0xb200000000000000000000dba9e310296c1066c0",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000dba9e310296c1066c0.png",
       "tags": [
         "stock"
       ]
@@ -861,6 +1204,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000a63e35e673e3776b88.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Karman Holdings Inc.",
+      "symbol": "KRMNc",
+      "address": "0xb200000000000000000000a70e43dff7acc203b0",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
       "tags": [
         "stock"
       ]
@@ -943,6 +1297,17 @@
       ]
     },
     {
+      "name": "Southwest Airlines Company",
+      "symbol": "LUVc",
+      "address": "0xb200000000000000000000d5c0393796e92fcab0",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000d5c0393796e92fcab0.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Lyft, Inc.",
       "symbol": "LYFTc",
       "address": "0xb20000000000000000000005717baa337022c782",
@@ -976,12 +1341,34 @@
       ]
     },
     {
+      "name": "MongoDB, Inc.",
+      "symbol": "MDBc",
+      "address": "0xb20000000000000000000086fffb23cbfbb1f1d8",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000086fffb23cbfbb1f1d8.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Meta Platforms Inc.",
       "symbol": "METAc",
       "address": "0xb2000000000000000000008bc8786b856e61707c",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000008bc8786b856e61707c.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Monster Beverage Corporation",
+      "symbol": "MNSTc",
+      "address": "0xb2000000000000000000005bcde0a6926919fef9",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000005bcde0a6926919fef9.png",
       "tags": [
         "stock"
       ]
@@ -1130,6 +1517,17 @@
       ]
     },
     {
+      "name": "Intellia Therapeutics, Inc.",
+      "symbol": "NTLAc",
+      "address": "0xb20000000000000000000054a4a3659b55272125",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000054a4a3659b55272125.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Novavax Inc",
       "symbol": "NVAXc",
       "address": "0xb200000000000000000000c597c476fcf9aed3a8",
@@ -1163,12 +1561,34 @@
       ]
     },
     {
+      "name": "Navitas Semiconductor Corporation",
+      "symbol": "NVTSc",
+      "address": "0xb2000000000000000000002a0ec8f8861ce98983",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000002a0ec8f8861ce98983.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Oklo Inc.",
       "symbol": "OKLOc",
       "address": "0xb2000000000000000000009188edfd2fcc8cc81e",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000009188edfd2fcc8cc81e.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Okta, Inc.",
+      "symbol": "OKTAc",
+      "address": "0xb2000000000000000000002570652530a5e0f771",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000002570652530a5e0f771.png",
       "tags": [
         "stock"
       ]
@@ -1202,6 +1622,28 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000347afba223d7b6b63c.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Ouster, Inc.",
+      "symbol": "OUSTc",
+      "address": "0xb200000000000000000000314b9f5f580168766a",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000314b9f5f580168766a.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "UiPath, Inc.",
+      "symbol": "PATHc",
+      "address": "0xb2000000000000000000006d02167c4864e72bd2",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000006d02167c4864e72bd2.png",
       "tags": [
         "stock"
       ]
@@ -1262,6 +1704,17 @@
       ]
     },
     {
+      "name": "Plug Power Inc.",
+      "symbol": "PLUGc",
+      "address": "0xb200000000000000000000c6dbae193c95c4e056",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000c6dbae193c95c4e056.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Philip Morris International Inc.",
       "symbol": "PMc",
       "address": "0xb2000000000000000000008fc2a8c23cf5937b66",
@@ -1290,6 +1743,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000009272a491812842aa84.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "ProPetro Holding Corp.",
+      "symbol": "PUMPc",
+      "address": "0xb200000000000000000000e1b0b17fd671771813",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000e1b0b17fd671771813.png",
       "tags": [
         "stock"
       ]
@@ -1328,6 +1792,17 @@
       ]
     },
     {
+      "name": "D-Wave Quantum Inc.",
+      "symbol": "QBTSc",
+      "address": "0xb2000000000000000000000d46361d597f543d06",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000000d46361d597f543d06.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Qualcomm Incorporated",
       "symbol": "QCOMc",
       "address": "0xb2000000000000000000005672d78eff30d24665",
@@ -1339,12 +1814,45 @@
       ]
     },
     {
+      "name": "Quantinuum Inc.",
+      "symbol": "QNTc",
+      "address": "0xb2000000000000000000003963c3beaa3eba9bfc",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "QuantumScape Corporation",
+      "symbol": "QSc",
+      "address": "0xb200000000000000000000bd938fa95e3e20c5a1",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000bd938fa95e3e20c5a1.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Quantum Computing Inc.",
       "symbol": "QUBTc",
       "address": "0xb200000000000000000000ca425ab42e07c35bc3",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000ca425ab42e07c35bc3.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "QXO, Inc.",
+      "symbol": "QXOc",
+      "address": "0xb2000000000000000000000cd31253817b36f88a",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000000cd31253817b36f88a.png",
       "tags": [
         "stock"
       ]
@@ -1378,6 +1886,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000cd7dfaef0423f1f103.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "symbol": "REGNc",
+      "address": "0xb2000000000000000000006377b3c06a3e3e9ae5",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000006377b3c06a3e3e9ae5.png",
       "tags": [
         "stock"
       ]
@@ -1438,6 +1957,39 @@
       ]
     },
     {
+      "name": "Rockwell Automation, Inc.",
+      "symbol": "ROKc",
+      "address": "0xb200000000000000000000252c42b75f49dacf59",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000252c42b75f49dacf59.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "RTX Corporation",
+      "symbol": "RTXc",
+      "address": "0xb200000000000000000000e6eb8a05d09d73dad5",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000e6eb8a05d09d73dad5.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "RUM Group Inc.",
+      "symbol": "RUMc",
+      "address": "0xb2000000000000000000000f28146eb28ea2835b",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000000f28146eb28ea2835b.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Sunrun Inc.",
       "symbol": "RUNc",
       "address": "0xb200000000000000000000b1b9200405fb52a8cf",
@@ -1493,6 +2045,17 @@
       ]
     },
     {
+      "name": "Starbucks Corporation",
+      "symbol": "SBUXc",
+      "address": "0xb200000000000000000000c3de197eac6faa1e64",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000c3de197eac6faa1e64.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Sea Limited",
       "symbol": "SEc",
       "address": "0xb2000000000000000000003088798f6d0722aaac",
@@ -1526,6 +2089,17 @@
       ]
     },
     {
+      "name": "Super Micro Computer, Inc.",
+      "symbol": "SMCIc",
+      "address": "0xb20000000000000000000065f11d53a1e442bb84",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000065f11d53a1e442bb84.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "The Simply Good Foods Company",
       "symbol": "SMPLc",
       "address": "0xb2000000000000000000001409f816682b7772b7",
@@ -1543,6 +2117,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000978546fe604b8dcbc6.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Snap Inc.",
+      "symbol": "SNAPc",
+      "address": "0xb2000000000000000000003f265ab1f74dd89ac0",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000003f265ab1f74dd89ac0.png",
       "tags": [
         "stock"
       ]
@@ -1614,6 +2199,28 @@
       ]
     },
     {
+      "name": "Sarepta Therapeutics, Inc.",
+      "symbol": "SRPTc",
+      "address": "0xb200000000000000000000964b7f3f335d7e70b5",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000964b7f3f335d7e70b5.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Constellation Brands, Inc.",
+      "symbol": "STZc",
+      "address": "0xb2000000000000000000001ac12227a8ae0ef3ac",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000001ac12227a8ae0ef3ac.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Smith & Wesson Brands, Inc.",
       "symbol": "SWBIc",
       "address": "0xb2000000000000000000003fe90a64263b7f9e74",
@@ -1631,6 +2238,50 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000e0b9460c97f38f412f.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Atlassian Corporation",
+      "symbol": "TEAMc",
+      "address": "0xb2000000000000000000004217b9b4f6f6acb7b8",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000004217b9b4f6f6acb7b8.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Tempus AI, Inc.",
+      "symbol": "TEMc",
+      "address": "0xb200000000000000000000d033253abb1104107b",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000d033253abb1104107b.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Teradyne, Inc.",
+      "symbol": "TERc",
+      "address": "0xb2000000000000000000006bc65af32d24870a2d",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000006bc65af32d24870a2d.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Target Corporation",
+      "symbol": "TGTc",
+      "address": "0xb200000000000000000000c715439d0cc5a8c67d",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000c715439d0cc5a8c67d.png",
       "tags": [
         "stock"
       ]
@@ -1746,6 +2397,17 @@
       ]
     },
     {
+      "name": "Upstart Holdings, Inc.",
+      "symbol": "UPSTc",
+      "address": "0xb2000000000000000000007a8a3ab2d3b319036d",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000007a8a3ab2d3b319036d.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Vale S.A.",
       "symbol": "VALEc",
       "address": "0xb20000000000000000000063376b142c0764b489",
@@ -1763,6 +2425,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000979ef4dd6a001b58b1.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Voyager Technologies, Inc.",
+      "symbol": "VOYGc",
+      "address": "0xb2000000000000000000004f13a2441d3c82ee54",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
       "tags": [
         "stock"
       ]
@@ -1856,6 +2529,17 @@
       ]
     },
     {
+      "name": "Petco Health and Wellness Company, Inc.",
+      "symbol": "WOOFc",
+      "address": "0xb200000000000000000000b5e07d13b2d68d60dd",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000b5e07d13b2d68d60dd.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "WeRide Inc.",
       "symbol": "WRDc",
       "address": "0xb200000000000000000000e88efe88d8ade3f0da",
@@ -1917,6 +2601,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000e2c4cb0f18b68cc776.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Zscaler, Inc.",
+      "symbol": "ZSc",
+      "address": "0xb20000000000000000000076a288b15b61ec78f6",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000076a288b15b61ec78f6.png",
       "tags": [
         "stock"
       ]

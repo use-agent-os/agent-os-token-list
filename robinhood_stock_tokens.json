@@ -1,9 +1,9 @@
 {
   "name": "Robinhood Stock Tokens",
-  "timestamp": "2026-11-26T18:24:43Z",
+  "timestamp": "2026-12-13T18:55:50Z",
   "version": {
     "major": 1,
-    "minor": 1,
+    "minor": 2,
     "patch": 0
   },
   "tags": {
@@ -450,6 +450,17 @@
       ]
     },
     {
+      "name": "Chipotle • Robinhood Token",
+      "symbol": "CMG",
+      "address": "0x677406e6d47a78dd9416cad79d93f8551282e5f6",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x677406e6d47a78dd9416cad79d93f8551282e5f6.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Coherent • Robinhood Token",
       "symbol": "COHR",
       "address": "0x92f9f459f1a9a5ad266b182be7bffd1c6c666894",
@@ -571,6 +582,17 @@
       ]
     },
     {
+      "name": "DoorDash • Robinhood Token",
+      "symbol": "DASH",
+      "address": "0x9ceed531991d5c04c69a2497056c4b3e984bca4d",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Datadog • Robinhood Token",
       "symbol": "DDOG",
       "address": "0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958",
@@ -621,6 +643,17 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0xc02f12b9fe9e707079ec0d546f3050d3f6c1f8bd.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Domino's Pizza • Robinhood Token",
+      "symbol": "DPZ",
+      "address": "0x999129f011665f03516186bbf1a61476bc531323",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x999129f011665f03516186bbf1a61476bc531323.png",
       "tags": [
         "stock"
       ]
@@ -1044,6 +1077,17 @@
       ]
     },
     {
+      "name": "Coca-Cola • Robinhood Token",
+      "symbol": "KO",
+      "address": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Kohls Corporation • Robinhood Token",
       "symbol": "KSS",
       "address": "0x12e3c047bf9aecaf9ddc98c05c31bfd1dd043993",
@@ -1171,6 +1215,17 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0xc0d6457c16cc70d6790dd43521c899c87ce02f35.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Monster • Robinhood Token",
+      "symbol": "MNST",
+      "address": "0x22d8e3b004288da6da60195a17031eba47d537e7",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x22d8e3b004288da6da60195a17031eba47d537e7.png",
       "tags": [
         "stock"
       ]
@@ -1473,6 +1528,17 @@
       ]
     },
     {
+      "name": "PepsiCo • Robinhood Token",
+      "symbol": "PEP",
+      "address": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Pfizer • Robinhood Token",
       "symbol": "PFE",
       "address": "0x7066a64c24e4206cd62e83bf198c1e7eb361f51e",
@@ -1699,6 +1765,17 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x95052ddcd5dc25641657424a8cf04834997e1730.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Starbucks • Robinhood Token",
+      "symbol": "SBUX",
+      "address": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
       "tags": [
         "stock"
       ]
