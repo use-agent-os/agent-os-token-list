@@ -1,9 +1,9 @@
 {
   "name": "Base Stock Tokens",
-  "timestamp": "2026-12-13T18:56:21Z",
+  "timestamp": "2026-12-16T17:07:39Z",
   "version": {
     "major": 1,
-    "minor": 3,
+    "minor": 4,
     "patch": 0
   },
   "tags": {
@@ -263,6 +263,17 @@
       ]
     },
     {
+      "name": "iShares Future AI & Tech ETF",
+      "symbol": "ARTYc",
+      "address": "0xb200000000000000000000568e6b6a8096aa847c",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000568e6b6a8096aa847c.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "AST SpaceMobile, Inc.",
       "symbol": "ASTSc",
       "address": "0xb200000000000000000000b1a29cf17a1819288a",
@@ -389,7 +400,7 @@
       "address": "0xb200000000000000000000535fe96f18204bfd96",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000535fe96f18204bfd96.png",
       "tags": [
         "stock"
       ]
@@ -477,7 +488,7 @@
       "address": "0xb200000000000000000000720133eedf525f93e2",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000720133eedf525f93e2.png",
       "tags": [
         "stock"
       ]
@@ -829,7 +840,7 @@
       "address": "0xb2000000000000000000005a41bef59807119850",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000005a41bef59807119850.png",
       "tags": [
         "stock"
       ]
@@ -1077,6 +1088,28 @@
       ]
     },
     {
+      "name": "iShares Gold Trust",
+      "symbol": "IAUc",
+      "address": "0xb200000000000000000000363b5ec76c4eddd308",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000363b5ec76c4eddd308.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "iShares Bitcoin Trust ETF",
+      "symbol": "IBITc",
+      "address": "0xb20000000000000000000048be148e888f416cb7",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000048be148e888f416cb7.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "ImmunityBio, Inc.",
       "symbol": "IBRXc",
       "address": "0xb20000000000000000000077d13d6c79b6c11c5a",
@@ -1088,12 +1121,34 @@
       ]
     },
     {
+      "name": "iShares Core MSCI EAFE ETF",
+      "symbol": "IEFAc",
+      "address": "0xb2000000000000000000001462e04dd600c172fe",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000001462e04dd600c172fe.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "iShares Core MSCI Emerging Markets ETF",
+      "symbol": "IEMGc",
+      "address": "0xb200000000000000000000e8b282538c6cdebdd7",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000e8b282538c6cdebdd7.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Infleqtion, Inc.",
       "symbol": "INFQc",
       "address": "0xb200000000000000000000b387255897c96fa9b1",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000b387255897c96fa9b1.png",
       "tags": [
         "stock"
       ]
@@ -1143,6 +1198,17 @@
       ]
     },
     {
+      "name": "iShares Nasdaq 100 ETF",
+      "symbol": "IQQc",
+      "address": "0xb20000000000000000000054e32549296d805cb2",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000054e32549296d805cb2.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "Intuitive Surgical, Inc.",
       "symbol": "ISRGc",
       "address": "0xb2000000000000000000002f7bd112b645574214",
@@ -1160,6 +1226,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000042cbbae483635c3774.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "iShares Core S&P 500 ETF",
+      "symbol": "IVVc",
+      "address": "0xb200000000000000000000edd89a22daa6fc7810",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000edd89a22daa6fc7810.png",
       "tags": [
         "stock"
       ]
@@ -1214,7 +1291,7 @@
       "address": "0xb200000000000000000000a70e43dff7acc203b0",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000a70e43dff7acc203b0.png",
       "tags": [
         "stock"
       ]
@@ -1764,7 +1841,7 @@
       "address": "0xb20000000000000000000065ca0f772a5502e976",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb20000000000000000000065ca0f772a5502e976.png",
       "tags": [
         "stock"
       ]
@@ -1819,7 +1896,7 @@
       "address": "0xb2000000000000000000003963c3beaa3eba9bfc",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000003963c3beaa3eba9bfc.png",
       "tags": [
         "stock"
       ]
@@ -2039,7 +2116,7 @@
       "address": "0xb200000000000000000000559ec0bedaacf436ea",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000559ec0bedaacf436ea.png",
       "tags": [
         "stock"
       ]
@@ -2078,12 +2155,34 @@
       ]
     },
     {
+      "name": "iShares 0-3 Month Treasury Bond ETF",
+      "symbol": "SGOVc",
+      "address": "0xb2000000000000000000007f82332a8339284597",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000007f82332a8339284597.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "SK hynix Inc.",
       "symbol": "SKHYc",
       "address": "0xb200000000000000000000187f7071d6e321a7d2",
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000187f7071d6e321a7d2.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "iShares Silver Trust",
+      "symbol": "SLVc",
+      "address": "0xb2000000000000000000007a1715f7c6cba6a3d9",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000007a1715f7c6cba6a3d9.png",
       "tags": [
         "stock"
       ]
@@ -2183,6 +2282,17 @@
       "chainId": 8453,
       "decimals": 8,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000002137743d4a01fe4e88.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "iShares Semiconductor ETF",
+      "symbol": "SOXXc",
+      "address": "0xb200000000000000000000efd976d1442314ec82",
+      "chainId": 8453,
+      "decimals": 8,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb200000000000000000000efd976d1442314ec82.png",
       "tags": [
         "stock"
       ]
@@ -2435,7 +2545,7 @@
       "address": "0xb2000000000000000000004f13a2441d3c82ee54",
       "chainId": 8453,
       "decimals": 8,
-      "logoURI": "https://dex.useagentos.dev/images/chains/8453.png",
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/8453/tokens/0xb2000000000000000000004f13a2441d3c82ee54.png",
       "tags": [
         "stock"
       ]

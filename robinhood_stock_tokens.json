@@ -1,9 +1,9 @@
 {
   "name": "Robinhood Stock Tokens",
-  "timestamp": "2026-12-13T18:55:50Z",
+  "timestamp": "2026-12-16T17:07:25Z",
   "version": {
     "major": 1,
-    "minor": 2,
+    "minor": 3,
     "patch": 0
   },
   "tags": {
@@ -637,6 +637,17 @@
       ]
     },
     {
+      "name": "DraftKings • Robinhood Token",
+      "symbol": "DKNG",
+      "address": "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "DigitalOcean • Robinhood Token",
       "symbol": "DOCN",
       "address": "0xc02f12b9fe9e707079ec0d546f3050d3f6c1f8bd",
@@ -874,6 +885,17 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Hasbro • Robinhood Token",
+      "symbol": "HAS",
+      "address": "0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa.png",
       "tags": [
         "stock"
       ]
@@ -1946,6 +1968,17 @@
       ]
     },
     {
+      "name": "Sony • Robinhood Token",
+      "symbol": "SONY",
+      "address": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
       "name": "SoundHound AI • Robinhood Token",
       "symbol": "SOUN",
       "address": "0x6e3dfd9f7e1649baa14d25cac18c94d62db10a54",
@@ -1985,6 +2018,17 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0xad622320e520de39e72d41ef07438c3fd3354875.png",
+      "tags": [
+        "stock"
+      ]
+    },
+    {
+      "name": "Spotify • Robinhood Token",
+      "symbol": "SPOT",
+      "address": "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x94e1c8e6009f4e4717388c02bed4c08f1fce7407.png",
       "tags": [
         "stock"
       ]
