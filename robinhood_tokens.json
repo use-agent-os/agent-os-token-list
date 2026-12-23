@@ -4,7 +4,7 @@
   "version": {
     "major": 0,
     "minor": 1,
-    "patch": 1
+    "patch": 2
   },
   "tags": {},
   "logoURI": "https://dex.useagentos.dev/images/chains/4663.png",
@@ -321,6 +321,14 @@
       "chainId": 4663,
       "decimals": 18,
       "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x0DdCAb9ae04bDA0c87eCC1640636FA11e8e613E8.png"
+    },
+    {
+      "name": "Chop",
+      "symbol": "CHOP",
+      "address": "0x100765a16f42636bd84ee1e86bc5107b84bcdba3",
+      "chainId": 4663,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/use-agent-os/agent-os-token-list/main/images/4663/tokens/0x100765a16f42636bd84ee1e86bc5107b84bcdba3.png"
     }
   ]
 }
